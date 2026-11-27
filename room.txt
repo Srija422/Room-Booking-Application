@@ -1,0 +1,6 @@
+Room Booking Application
+
+Room Number: 101
+Room Type: AC
+Room Price: 1000
+Availability: Available
